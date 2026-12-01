@@ -1,0 +1,51 @@
+section { background-color: white; background-image: url("road.jpg"); background-position: center; background-repeat: no-repeat; background-size: contain; background-attachment: fixed;}
+/* the car */
+.boxx-car {background-color: rgb(19, 94, 7); width: 369px; height: 200px; display: flex; flex-wrap: wrap; gap: 0px; border: 5px solid rgb(255, 255, 255); flex-direction: row; display: flex; flex-wrap: wrap; gap: 2px; margin-top: 200px; animation: move 20s linear infinite alternate;
+border-radius: 10px 10px 0px 0px;}
+.box-front {background-color: blue; width: 370px; height: 65%; border-radius: 10px 10px 0px 0px; margin-left: 0px; display: flex; flex-wrap: wrap; gap: 2px;}
+.box-below {background-color: rgb(7, 36, 66); width: 370px; height: 20px; border-radius: 0px 5px 5px 0px;}
+.box-in {background-color: blue; width: 200px; height: 125px; margin-left: 10px; border-radius: 15px 50px 0px 10px; display: flex; flex-wrap: wrap; gap: 5px;}
+.box-fit {background-color: blue; margin-left: 4px; width: 190px; height: 5px; display: flex; flex-wrap: wrap; gap: 5px;}
+.window1 {background-color: rgb(185, 185, 185); margin-left: 20px; width: 30px; height: 50px;}
+.window2 {background-color: rgb(185, 185, 185); margin-left: 30px; width: 30px; height: 50px;}
+.window3 {background-color: rgb(185, 185, 185); margin-left: 30px; width: 30px; height: 50px;}
+.window4 {background-color: rgb(185, 185, 185); margin-left: 20px; margin-top: 55px;width: 30px; height: 40px; border-radius: 0px 20px 0px 0px;}
+.door {background-color: rgb(197, 180, 180); margin-left: 5px; margin-top: 50px ; width: 40px; height: 70px; border-radius: 0px 10px 0px 0px; box-shadow: 0px 2px 5px 2px rgb(128, 99, 99);}
+.box-upper {background-color: blue; width: 370px; height: 5px;}
+.tire1 {background-color: rgb(0, 0, 0); margin-left: 20px; border-radius: 60%; width: 50px; height: 50px; display: flex; flex-wrap: wrap; gap: 5px;}
+.tire2 {background-color: rgb(0, 0, 0); margin-left: 220px; border-radius: 60%; width: 50px; height: 50px; display: flex; flex-wrap: wrap; gap: 5px;}
+/* small boxes in tire */
+.box1-tire1 {background-color: rgb(174, 138, 138); border-radius: 60%; width: 12px; height: 15px; align-items: center; align-self: center; align-content: center; text-align: center; margin-left: 20px; animation: revolve 1ms ease-in-out infinite;}
+.box1-tire2 {background-color: rgb(174, 138, 138); border-radius: 60%; width: 12px; height: 15px; align-items: center; align-self: center; align-content: center; text-align: center; margin-left: 20px; animation: revolve 1ms ease-in-out infinite;}
+.driver {background-color: rgb(0, 0, 0); border-radius: 60%; width: 20px; height: 17px; align-items: center; align-self: center; align-content: center; text-align: center; margin-left: 1px; margin-top: 20.5px;}
+.driver-face {background-color: rgb(255, 205, 136); border-radius: 60%; width: 8px; height: 10px; align-items: center; align-self: center; align-content: center; text-align: center; margin-left: 10.5px; margin-top: 2px;}
+.driver-trunk {background-color: rgb(0, 0, 0); border-radius: 60%; width: 18px; height: 6px; align-items: center; align-self: center; align-content: center; text-align: center; margin-left: 3.5px; margin-top: 2px; border-radius: 0px 20px 0px 0px;}
+.driver-eye {background-color: rgb(0, 0, 0); border-radius: 60%; width: 3px; height: 5px; align-items: center; align-self: center; align-content: center; text-align: center; margin-left: 2px; margin-top: 1.5px; animation: blink3 8s ease-in 5;}
+.road {background-color: black; width: 100%; height: 5px;}
+.head-light1 {background-color: rgb(255, 255, 255); width: 15px; height: 15px; margin-left: 354px; margin-top: 0px; animation: blink1 1s ease-out infinite;}
+.head-light2 {background-color: rgb(255, 255, 255); width: 15px; height: 15px; margin-left: 354px; margin-top: 1px; animation: blink2 1s ease-out infinite;}
+
+/* animations on headlights */
+@keyframes blink1 {
+    50%{background-color: orange; opacity: 1;}
+    75%{background-color: rgb(206, 202, 194); opacity: 0;}
+    100%{background-color: rgb(255, 55, 0); opacity: 1;}
+}
+@keyframes blink2 {
+    50%{background-color: rgb(94, 255, 0); opacity: 1;}
+    100%{background-color: rgb(255, 55, 0); opacity: 1;}
+}
+/* animations of the whole bus */
+@keyframes revolve {
+    to {transform: rotate(360deg);}
+    25% {background-color: rgb(107, 101, 101); opacity: 1;}
+    50% {background-color: rgb(255, 255, 255); opacity: 0;}
+    100% {background-color: rgb(203, 135, 135); opacity: 1;}
+}
+@keyframes move {
+    from {transform: translateX(0px);}
+    to{transform: translateX(1000px);}
+}
+@keyframes blink3 {
+    100%{background-color: rgb(255, 205, 136);}
+}
